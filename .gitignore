@@ -1,0 +1,20 @@
+# ESP-IDF build output
+build/
+build_*/
+managed_components/
+sdkconfig.old
+
+# Release artifacts (firmware images contain credentials baked in at build time)
+dist/
+*.bin
+*.elf
+*.map
+
+# Local tooling / editor state
+.workbuddy/
+.vscode/
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.log
